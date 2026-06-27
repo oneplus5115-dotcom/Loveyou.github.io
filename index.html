@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>ချစ်တယ်မလား?</title>
+</head>
+<body style="text-align: center; font-family: sans-serif;">
+    <h1>မင်းငါ့ကို ချစ်လား?</h1>
+    <button onclick="alert('Yay! ငါလည်းမင်းကို ချစ်တယ်!')">ချစ်တယ်</button>
+    <button id="noBtn" onmouseover="moveNoButton()" style="position: absolute;">မချစ်ဘူး</button>
+
+    <script>
+        function moveNoButton() {
+            const noBtn = document.getElementById('noBtn');
+            noBtn.style.top = Math.random() * 80 + '%';
+            noBtn.style.left = Math.random() * 80 + '%';
+        }
+    </script>
+</body>
+</html>
